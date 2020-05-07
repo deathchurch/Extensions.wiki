@@ -19,7 +19,7 @@ Static Methods
 
 > Package: `Bnpp.Core.Extensions.System`
 
-Extensions to <see cref="T:System.String"></see>
+Extensions to `System.String`
 ```csharp
 public static class Bnpp.Core.Extensions.System.StringExtensions
 
