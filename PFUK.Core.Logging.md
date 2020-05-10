@@ -10,7 +10,7 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Dictionary<String, Object>` | AdditionalInfo | The `System.Collections.Generic.Dictionary`2` of Additional Information. | 
+| `Dictionary<String, Object>` | AdditionalInfo | The `System.Collections.Generic.Dictionary` of Additional Information. | 
 | `String` | CorrelationId | The Correlation Id. | 
 | `Int32` | CustomerId | The Customer Id. | 
 | `String` | CustomerName | The Customer Name. | 
